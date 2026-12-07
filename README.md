@@ -2,9 +2,8 @@
 
 챗봇 과제를 하는 저장소다. `data/`의 학습 문항을 고치고(필요하면 `training.toml`의 학습 설정도) `uv run train "메모"`를 실행하면, LoRA 학습, GGUF 변환, Ollama 등록, 검증 문항과 공개 20문항 평가를 차례로 하고 결과를 `runs/`에 run 하나로 기록한다. 문항을 고쳐 다시 학습하기를 되풀이하며 점수를 올리고, 쌓인 run 기록을 정리해 보고서를 쓴다.
 
-챗봇 과제는 모두 이 틀로 한다(필수).   
-시작 순서는 [처음 할 일](#처음-할-일)에 있다. 과제 규칙의 정본은 14주차 [과제 안내](https://github.com/gbox3d/teaching_repo/blob/main/open_source_ai/weeks/week14_chatbot_project/assignment_brief.md)이고, 교수자가 챗봇과 보고서를 평가하는 방법은 [평가 방법](evaluation.md)에 있다.   
-첫 run 만들기 → 학습 문항 수정 → 재학습과 비교는 특강 한 강의에서 실습한다([특강 안내](https://github.com/gbox3d/teaching_repo/blob/main/open_source_ai/specials/chatbot_finetune/README.md), [실습지](https://github.com/gbox3d/teaching_repo/blob/main/open_source_ai/specials/chatbot_finetune/lab.md)).
+챗봇 과제는 모두 이 틀로 한다(필수). 
+시작 순서는 [처음 할 일](#처음-할-일)에 있다. 과제 규칙의 정본은 14주차 [과제 안내](https://github.com/gbox3d/teaching_repo/blob/main/open_source_ai/weeks/week14_chatbot_project/assignment_brief.md)이고, 교수자가 챗봇과 보고서를 평가하는 방법은 [평가 방법](evaluation.md)에 있다. 첫 run 만들기 → 학습 문항 수정 → 재학습과 비교는 특강 한 강의에서 실습한다([특강 안내](https://github.com/gbox3d/teaching_repo/blob/main/open_source_ai/specials/chatbot_finetune/README.md), [실습지](https://github.com/gbox3d/teaching_repo/blob/main/open_source_ai/specials/chatbot_finetune/lab.md)).
 
 ## 처음 할 일
 
